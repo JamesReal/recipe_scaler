@@ -69,7 +69,7 @@ def boil_gravities(og_plato, v):
 
 
 # ================================================================ sidebar
-st.title("🍺 Brewery Scale-Up Calculator")
+st.title("Brewery Scale-Up Calculator")
 st.caption("Benchtop → production. All gravities in °Plato. Open the "
            "“How this is calculated” panels to see each formula with your numbers.")
 
